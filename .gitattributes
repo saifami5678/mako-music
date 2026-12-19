@@ -1,0 +1,4 @@
+# keep line endings the same on every computer
+* text=auto eol=lf
+# instrument recordings: one very long line each, so do not compare them as text
+sounds/*.js -text -diff linguist-generated
